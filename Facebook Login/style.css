@@ -1,0 +1,184 @@
+.facebook-logo {
+  width: 320px;
+}
+
+.info {
+  font-family: Roboto, Arial;
+  font-weight: 400;
+
+  font-size: 28px;
+}
+.image-section {
+  width: 500px;
+
+  margin-top: 200px;
+  margin-left: 220px;
+}
+.para {
+  width: 520px;
+
+  margin-left: 220px;
+  padding-left: 28px;
+  padding-bottom: 30px;
+  position: absolute;
+  left: 10px;
+  top: 268px;
+}
+
+body {
+  background-color: #f0f2f5;
+}
+
+.login-section {
+  position: absolute;
+  top: 160px;
+  left: 850px;
+  border: 2px solid;
+  border-color: rgb(255, 255, 255);
+  border-style: solid;
+  border-radius: 10px;
+  background-color: white;
+
+  width: 400px;
+  height: 360px;
+
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+.email {
+  width: 350px;
+
+  margin-left: 10px;
+  margin-top: 20px;
+
+  font-family: Roboto, Arial;
+
+  border-color: rgb(221, 223, 226);
+
+  border-style: solid;
+  border-radius: 6px;
+  border-width: 0.8px;
+
+  padding-top: 14px;
+  padding-bottom: 14px;
+  padding-left: 16px;
+}
+
+.email::placeholder {
+  font-size: 16px;
+}
+
+.pass {
+  width: 350px;
+
+  margin-top: 10px;
+  margin-left: 10px;
+
+  font-family: Roboto, Arial;
+
+  border-color: rgb(221, 223, 226);
+  padding-left: 16px;
+  border-style: solid;
+  border-radius: 6px;
+  border-width: 0.8px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.pass::placeholder {
+  font-size: 16px;
+}
+
+.login {
+  width: 370px;
+
+  margin-top: 20px;
+  margin-left: 10px;
+
+  font-family: Arial;
+  background-color: rgb(8, 102, 255);
+  color: rgb(255, 255, 255);
+  border: none;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  padding-right: 0px;
+  padding-left: 0px;
+
+  font-weight: 700;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 1s;
+}
+
+.login:hover {
+  opacity: 0.7;
+}
+
+.link {
+  margin-left: 80px;
+  margin-top: 200px;
+
+  font-family: Roboto, Arial;
+
+  color: rgb(8, 102, 255);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.link:hover {
+  text-decoration-color: rgb(8, 102, 255);
+  color: rgb(8, 102, 255);
+  text-decoration: underline;
+}
+
+.c {
+  margin-left: 90px;
+  margin-top: 90px;
+
+  font-family: Arial;
+  background-color: rgb(66, 183, 42);
+  color: rgb(255, 255, 255);
+  font-weight: 700;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+
+  font-size: 17px;
+  transition: opacity 2s;
+}
+
+.c:hover {
+  opacity: 0.7;
+}
+
+.link1 {
+  position: absolute;
+  top: 204px;
+  left: 50px;
+}
+
+.line {
+  width: 360px;
+  height: 800;
+  border-top-color: rgb(218, 221, 225);
+  border-top-width: 1px;
+  border-top-style: solid;
+  position: absolute;
+  top: 250px;
+  left: 20px;
+}
+
+.text {
+  font-family: Roboto, Arial;
+
+  position: absolute;
+
+  top: 388px;
+  left: 50px;
+  font-size: 14px;
+}
